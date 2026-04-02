@@ -31,6 +31,22 @@ A simple iOS app built with UIKit that allows users to search for GIFs using the
 - `Networking` – API client, endpoint builder, and network errors
 - `Core` – coordinator and shared utilities
 
+## Giphy API Key Setup
+
+You can find the official [Giphy API documentation](https://developers.giphy.com/docs/api/) here.
+
+To run the project, create your own Giphy API key on the Giphy Developers portal.
+
+1. Create a local `Config.xcconfig` file in the project root.
+2. Add the following line:
+
+   `GIPHY_API_KEY = your_api_key_here`
+
+3. Make sure `Config.xcconfig` is selected for Debug and Release build configurations.
+4. The app reads the key through `Info.plist`.
+
+`Config.xcconfig` is excluded from Git to keep the API key private.
+
 ## How It Works
 
 The app starts on the search screen, where the user can type a query to search for GIFs.
