@@ -6,6 +6,21 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		77DCBD7E2F7C4D3000AA9C83 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD7D2F7C4D3000AA9C83 /* Constants.swift */; };
+		77DCBD802F7D7D2B00AA9C83 /* GiphyEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD7F2F7D7D2A00AA9C83 /* GiphyEndpoint.swift */; };
+		77DCBD822F7D7D7600AA9C83 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD812F7D7D7600AA9C83 /* NetworkError.swift */; };
+		77DCBD842F7D7DA500AA9C83 /* GiphyAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD832F7D7DA500AA9C83 /* GiphyAPIClient.swift */; };
+		77DCBD862F7D7DDD00AA9C83 /* GifResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD852F7D7DDD00AA9C83 /* GifResponse.swift */; };
+		77DCBD882F7D7F1300AA9C83 /* SearchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD872F7D7F1300AA9C83 /* SearchViewController.swift */; };
+		77DCBD8A2F7D829000AA9C83 /* GifCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD892F7D829000AA9C83 /* GifCell.swift */; };
+		77DCBD912F7D8DE500AA9C83 /* GifDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD902F7D8DE500AA9C83 /* GifDetailViewController.swift */; };
+		77DCBD932F7D9D9600AA9C83 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD922F7D9D9600AA9C83 /* NetworkMonitor.swift */; };
+		77DCBD952F7D9F9E00AA9C83 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DCBD942F7D9F9E00AA9C83 /* AppCoordinator.swift */; };
+		77F60DD52F7EAE2300A6D2A6 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 77F60DD42F7EAE2300A6D2A6 /* SDWebImage */; };
+		77F60DD72F7EE33C00A6D2A6 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 77F60DD62F7EE32D00A6D2A6 /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		77DCBD542F7C4A5A00AA9C83 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +42,17 @@
 		77DCBD3D2F7C4A5900AA9C83 /* GiphySearchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GiphySearchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		77DCBD532F7C4A5A00AA9C83 /* GiphySearchAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GiphySearchAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		77DCBD5D2F7C4A5A00AA9C83 /* GiphySearchAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GiphySearchAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		77DCBD7D2F7C4D3000AA9C83 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		77DCBD7F2F7D7D2A00AA9C83 /* GiphyEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiphyEndpoint.swift; sourceTree = "<group>"; };
+		77DCBD812F7D7D7600AA9C83 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		77DCBD832F7D7DA500AA9C83 /* GiphyAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GiphyAPIClient.swift; sourceTree = "<group>"; };
+		77DCBD852F7D7DDD00AA9C83 /* GifResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GifResponse.swift; sourceTree = "<group>"; };
+		77DCBD872F7D7F1300AA9C83 /* SearchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewController.swift; sourceTree = "<group>"; };
+		77DCBD892F7D829000AA9C83 /* GifCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GifCell.swift; sourceTree = "<group>"; };
+		77DCBD902F7D8DE500AA9C83 /* GifDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GifDetailViewController.swift; sourceTree = "<group>"; };
+		77DCBD922F7D9D9600AA9C83 /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		77DCBD942F7D9F9E00AA9C83 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		77F60DD62F7EE32D00A6D2A6 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -65,6 +91,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				77F60DD52F7EAE2300A6D2A6 /* SDWebImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,9 +115,15 @@
 		77DCBD342F7C4A5900AA9C83 = {
 			isa = PBXGroup;
 			children = (
+				77F60DD62F7EE32D00A6D2A6 /* README.md */,
+				77DCBD7A2F7C4CBE00AA9C83 /* Features */,
+				77DCBD792F7C4CB100AA9C83 /* Models */,
+				77DCBD782F7C4CA000AA9C83 /* Networking */,
+				77DCBD772F7C4C9800AA9C83 /* Core */,
 				77DCBD3F2F7C4A5900AA9C83 /* GiphySearchApp */,
 				77DCBD562F7C4A5A00AA9C83 /* GiphySearchAppTests */,
 				77DCBD602F7C4A5A00AA9C83 /* GiphySearchAppUITests */,
+				77F60DD32F7EAE2300A6D2A6 /* Frameworks */,
 				77DCBD3E2F7C4A5900AA9C83 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +136,67 @@
 				77DCBD5D2F7C4A5A00AA9C83 /* GiphySearchAppUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		77DCBD772F7C4C9800AA9C83 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				77DCBD7D2F7C4D3000AA9C83 /* Constants.swift */,
+				77DCBD922F7D9D9600AA9C83 /* NetworkMonitor.swift */,
+				77DCBD942F7D9F9E00AA9C83 /* AppCoordinator.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		77DCBD782F7C4CA000AA9C83 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				77DCBD7F2F7D7D2A00AA9C83 /* GiphyEndpoint.swift */,
+				77DCBD812F7D7D7600AA9C83 /* NetworkError.swift */,
+				77DCBD832F7D7DA500AA9C83 /* GiphyAPIClient.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		77DCBD792F7C4CB100AA9C83 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				77DCBD852F7D7DDD00AA9C83 /* GifResponse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		77DCBD7A2F7C4CBE00AA9C83 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				77DCBD7C2F7C4CD400AA9C83 /* Detail */,
+				77DCBD7B2F7C4CC600AA9C83 /* Search */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		77DCBD7B2F7C4CC600AA9C83 /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				77DCBD872F7D7F1300AA9C83 /* SearchViewController.swift */,
+				77DCBD892F7D829000AA9C83 /* GifCell.swift */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		77DCBD7C2F7C4CD400AA9C83 /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				77DCBD902F7D8DE500AA9C83 /* GifDetailViewController.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		77F60DD32F7EAE2300A6D2A6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,6 +219,7 @@
 			);
 			name = GiphySearchApp;
 			packageProductDependencies = (
+				77F60DD42F7EAE2300A6D2A6 /* SDWebImage */,
 			);
 			productName = GiphySearchApp;
 			productReference = 77DCBD3D2F7C4A5900AA9C83 /* GiphySearchApp.app */;
@@ -208,6 +303,9 @@
 			);
 			mainGroup = 77DCBD342F7C4A5900AA9C83;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				77F60DD22F7EAC8B00A6D2A6 /* XCRemoteSwiftPackageReference "SDWebImage" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 77DCBD3E2F7C4A5900AA9C83 /* Products */;
 			projectDirPath = "";
@@ -225,6 +323,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				77F60DD72F7EE33C00A6D2A6 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -249,6 +348,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				77DCBD842F7D7DA500AA9C83 /* GiphyAPIClient.swift in Sources */,
+				77DCBD862F7D7DDD00AA9C83 /* GifResponse.swift in Sources */,
+				77DCBD8A2F7D829000AA9C83 /* GifCell.swift in Sources */,
+				77DCBD912F7D8DE500AA9C83 /* GifDetailViewController.swift in Sources */,
+				77DCBD882F7D7F1300AA9C83 /* SearchViewController.swift in Sources */,
+				77DCBD822F7D7D7600AA9C83 /* NetworkError.swift in Sources */,
+				77DCBD802F7D7D2B00AA9C83 /* GiphyEndpoint.swift in Sources */,
+				77DCBD952F7D9F9E00AA9C83 /* AppCoordinator.swift in Sources */,
+				77DCBD7E2F7C4D3000AA9C83 /* Constants.swift in Sources */,
+				77DCBD932F7D9D9600AA9C83 /* NetworkMonitor.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -583,6 +692,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		77F60DD22F7EAC8B00A6D2A6 /* XCRemoteSwiftPackageReference "SDWebImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImage.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.21.7;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		77F60DD42F7EAE2300A6D2A6 /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 77F60DD22F7EAC8B00A6D2A6 /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 77DCBD352F7C4A5900AA9C83 /* Project object */;
 }
